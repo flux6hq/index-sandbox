@@ -1,0 +1,2 @@
+-- index-sandbox — minimal Lua helper module
+-- Author: @flux6hq
